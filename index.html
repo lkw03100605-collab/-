@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스마트 분리수거 사전</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>♻️ 에코 분리수거 사전</h1>
+            <div class="region-select-box">
+                <label for="region-select">📍 내 지역 설정:</label>
+                <select id="region-select">
+                    <option value="default">기본 (전국 공통)</option>
+                    <option value="seoul_gangnam">서울특별시 강남구</option>
+                    <option value="busan_haeundae">부산광역시 해운대구</option>
+                </select>
+            </div>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <input type="text" id="search-input" placeholder="헷갈리는 쓰레기 이름을 검색해보세요! (예: 페트병, 영수증)">
+            </div>
+
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">전체</button>
+                <button class="tab-btn" data-category="플라스틱">플라스틱</button>
+                <button class="tab-btn" data-category="비닐">비닐</button>
+                <button class="tab-btn" data-category="종이 / 팩">종이/팩</button>
+                <button class="tab-btn" data-category="유리">유리</button>
+                <button class="tab-btn" data-category="일반쓰레기">일반</button>
+            </div>
+
+            <div id="guide-list" class="guide-list">
+                </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
